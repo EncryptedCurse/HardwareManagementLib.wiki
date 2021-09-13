@@ -3,29 +3,45 @@ The `Device` class represents a single hardware device.
 
 ## Fields
 
-### `instancePath` <sub>string</sub>
+### `instancePath`
+`string`
+
 Unique system-supplied [instance ID](https://docs.microsoft.com/en-us/windows-hardware/drivers/install/device-instance-ids).
 
-### `hardwareID` <sub>string</sub>
+### `hardwareId`
+`string`
+
 Vendor-defined [hardware ID](https://docs.microsoft.com/en-us/windows-hardware/drivers/install/hardware-ids). Note that unlike `instancePath`, multiple devices can share a single `hardwareID`!
 
-### `friendlyName` <sub>string</sub>
+### `friendlyName`
+`string`
+
 Friendly name.
 
-### `description` <sub>string</sub>
+### `description`
+`string`
+
 Description.
 
-### `status` <sub>DeviceStatus</sub>
+### `status`
+`string`
+
 Whether the device is currently enabled or disabled.
 
 
 ## Methods
 
-### `Disable()` <sub>Native.ReturnCode</sub>
+### `Disable()`
+`Native.ReturnCode`
+
 Disable the device.
 
-### `Enable()` <sub>Native.ReturnCode</sub>
+### `Enable()`
+`Native.ReturnCode`
+
 Enable the device.
 
-### `Restart()` <sub>Native.ReturnCode</sub>
+### `Restart()`
+`Native.ReturnCode`
+
 Restart the device.
