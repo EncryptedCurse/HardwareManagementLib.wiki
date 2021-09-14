@@ -32,16 +32,16 @@ Whether the device is currently disabled or enabled. If the status cannot be det
 ## Methods
 
 ### `Disable()`
-`Native.ReturnCode`
+[`Native.ReturnCode`](ReturnCode-enumeration)
 
 Disable the device.
 
 ### `Enable()`
-`Native.ReturnCode`
+[`Native.ReturnCode`](ReturnCode-enumeration)
 
 Enable the device.
 
 ### `Restart()`
-`Native.ReturnCode`
+[`Native.ReturnCode`](ReturnCode-enumeration)
 
 Restart the device.
