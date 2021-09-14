@@ -24,9 +24,9 @@ Friendly name.
 Description.
 
 ### `status`
-`string`
+[`DeviceStatus`](DeviceStatus-enumeration)
 
-Whether the device is currently enabled or disabled.
+Whether the device is currently disabled or enabled.
 
 
 ## Methods
