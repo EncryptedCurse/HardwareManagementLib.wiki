@@ -19,7 +19,7 @@ Name | Equivalent value
 `CR_DEVNODE_HAS_REQS` | `0xA`
 `CR_DEVINST_HAS_REQS` | `CR_DEVNODE_HAS_REQS`
 `CR_INVALID_RESOURCEID` | `0xB`
-`CR_DLVXD_NOT_FOUND` | `0xC`
+`CR_DLVXD_NOT_FOUND`[<sup>2</sup>](#2) | `0xC`
 `CR_NO_SUCH_DEVNODE` | `0xD`
 `CR_NO_SUCH_DEVINST` | `CR_NO_SUCH_DEVNODE`
 `CR_NO_MORE_LOG_CONF` | `0xE`
@@ -31,7 +31,7 @@ Name | Equivalent value
 `CR_FAILURE` | `0x13`
 `CR_NO_SUCH_LOGICAL_DEV` | `0x14`
 `CR_CREATE_BLOCKED` | `0x15`
-`CR_NOT_SYSTEM_VM` | `0x16`
+`CR_NOT_SYSTEM_VM`[<sup>2</sup>](#2) | `0x16`
 `CR_REMOVE_VETOED` | `0x17`
 `CR_APM_VETOED` | `0x18`
 `CR_INVALID_LOAD_TYPE` | `0x19`
@@ -56,11 +56,11 @@ Name | Equivalent value
 `CR_NO_DEPENDENT` | `0x2C`
 `CR_SAME_RESOURCES` | `0x2D`
 `CR_NO_SUCH_REGISTRY_KEY` | `0x2E`
-`CR_INVALID_MACHINENAME` | `0x2F`
-`CR_REMOTE_COMM_FAILURE` | `0x30`
-`CR_MACHINE_UNAVAILABLE` | `0x31`
-`CR_NO_CM_SERVICES` | `0x32`
-`CR_ACCESS_DENIED` | `0x33`
+`CR_INVALID_MACHINENAME`[<sup>1</sup>](#1) | `0x2F`
+`CR_REMOTE_COMM_FAILURE`[<sup>1</sup>](#1) | `0x30`
+`CR_MACHINE_UNAVAILABLE`[<sup>1</sup>](#1) | `0x31`
+`CR_NO_CM_SERVICES`[<sup>1</sup>](#1) | `0x32`
+`CR_ACCESS_DENIED`[<sup>1</sup>](#1) | `0x33`
 `CR_CALL_NOT_IMPLEMENTED` | `0x34`
 `CR_INVALID_PROPERTY` | `0x35`
 `CR_DEVICE_INTERFACE_ACTIVE` | `0x36`
@@ -70,3 +70,10 @@ Name | Equivalent value
 `CR_INVALID_INDEX` | `0x3A`
 `CR_INVALID_STRUCTURE_SIZE` | `0x3B`
 `NUM_CR_RESULTS` | `0x3C`
+
+
+## Remarks
+
+<a id="1"><sup>1</sup></a> NT only.
+
+<a id="2"><sup>2</sup></a> Windows 95 only.
