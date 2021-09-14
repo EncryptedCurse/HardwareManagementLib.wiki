@@ -26,7 +26,7 @@ Description.
 ### `status`
 [`DeviceStatus`](DeviceStatus-enumeration)
 
-Whether the device is currently disabled or enabled.
+Whether the device is currently disabled or enabled. If the status cannot be determined, it will default to `DeviceStatus.Unknown`.
 
 
 ## Methods
