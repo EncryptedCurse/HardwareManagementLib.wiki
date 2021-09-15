@@ -20,7 +20,7 @@ using HardwareManagementLib;
 namespace ExampleApp {
     public class Example {
         public Example() {
-            Device device = CfgMgr.GetDeviceByInstancePath("ROOT\NET\0000");
+            Device device = ConfigManager.GetDeviceByInstancePath("ROOT\NET\0000");
             if (device != null && device.status == DeviceStatus.Enabled) {
                 ...
             }
